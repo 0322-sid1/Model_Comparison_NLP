@@ -1,0 +1,261 @@
+text,sentiment
+This product is amazing and works perfectly!,Positive
+I love this movie so much!,Positive
+The service was excellent and friendly.,Positive
+Best purchase ever! Highly recommend.,Positive
+This book is fantastic and engaging.,Positive
+Outstanding quality and great value.,Positive
+I'm very happy with my purchase.,Positive
+Absolutely fantastic experience!,Positive
+This is the best product I've ever used.,Positive
+Great customer service and fast delivery.,Positive
+This is terrible and doesn't work at all.,Negative
+I hate this product so much!,Negative
+The worst experience ever.,Negative
+Very disappointed with this purchase.,Negative
+Poor quality and bad customer service.,Negative
+This movie was boring and a waste of time.,Negative
+Absolutely horrible! Do not buy!,Negative
+Not worth the money at all.,Negative
+The worst book I've ever read.,Negative
+Terrible experience and very frustrating.,Negative
+This product is okay but could be better.,Neutral
+It's an average item nothing special.,Neutral
+Decent product for the price.,Neutral
+Not bad but not great either.,Neutral
+It works as described.,Neutral
+The product arrived on time and works.,Neutral
+I found it useful but not amazing.,Neutral
+Average quality nothing exceptional.,Neutral
+It does what it's supposed to do.,Neutral
+Just a regular product nothing fancy.,Neutral
+This amazing product exceeded my expectations!,Positive
+Love it! Perfect for my needs.,Positive
+Incredible quality and worth every penny!,Positive
+Can't imagine living without this now.,Positive
+This is exactly what I was looking for!,Positive
+Beautifully designed and very functional.,Positive
+The best decision I've made this year.,Positive
+Simply outstanding in every way!,Positive
+Fantastic product with great features.,Positive
+I'm absolutely thrilled with this purchase.,Positive
+This is a complete waste of money.,Negative
+Broke after just one day of use.,Negative
+Worst investment I've made.,Negative
+Completely useless and broken.,Negative
+Total disaster from start to finish.,Negative
+Never buying from this company again.,Negative
+This is garbage quality.,Negative
+Extremely disappointed and upset.,Negative
+Absolutely terrible from every angle.,Negative
+A total rip-off don't waste your money.,Negative
+Good product overall satisfied.,Positive
+Very satisfied with this purchase.,Positive
+Definitely would recommend this.,Positive
+Great quality and good price.,Positive
+I really like this product.,Positive
+Perfect solutions for my problem.,Positive
+Excellent value for money.,Positive
+Works great and looks nice.,Positive
+Very happy with the results.,Positive
+This exceeded my expectations greatly.,Positive
+Not very good disappointing purchase.,Negative
+Doesn't meet my expectations at all.,Negative
+Waste of time and money.,Negative
+Regret buying this product.,Negative
+Should have returned it earlier.,Negative
+Very unsatisfied with quality.,Negative
+Bad experience overall.,Negative
+Not recommended at all.,Negative
+Poor design and poor functionality.,Negative
+Extremely dissatisfied with service.,Negative
+Pretty good value for the price.,Neutral
+It's acceptable and functional.,Neutral
+Neither good nor bad.,Neutral
+Alright product nothing remarkable.,Neutral
+Serves its purpose adequately.,Neutral
+Standard and basic product.,Neutral
+Does the job expected.,Neutral
+Normal quality for the price.,Neutral
+Fairly decent overall.,Neutral
+Just what I expected actually.,Neutral
+This is absolutely wonderful!,Positive
+Best thing ever created truly!,Positive
+I'm in love with this product!,Positive
+Perfect quality exceptional service!,Positive
+Can't thank you enough brilliant!,Positive
+Amazing innovation and design choice!,Positive
+Outstanding performance all around!,Positive
+Fantastic value exceptional quality!,Positive
+Best company ever highly impressed!,Positive
+Incredible attention to detail here!,Positive
+This is absolutely horrible!,Negative
+Terrible quality poor workmanship!,Negative
+Useless garbage complete waste!,Negative
+Worst product ever purchased!,Negative
+Horrible experience start to finish!,Negative
+Should be illegal to sell this!,Negative
+Absolutely pathetic must avoid!,Negative
+Disgusting quality not acceptable!,Negative
+Never again with this company!,Negative
+Horrific experience all around!,Negative
+It's fine nothing special here.,Neutral
+Regular product does job okay.,Neutral
+Basic functionality meets needs.,Neutral
+Acceptable standard quality fine.,Neutral
+Works as advertised basically.,Neutral
+Decent enough for purpose.,Neutral
+Standard issue nothing unique.,Neutral
+Meets basic requirements set.,Neutral
+Average item fairly typical.,Neutral
+Ordinary product quite normal.,Neutral
+Absolutely love it exceeded all expectations!,Positive
+This is the greatest purchase of my life!,Positive
+Five stars excellent outstanding work!,Positive
+Couldn't ask for anything better really!,Positive
+Phenomenal product highly satisfied truly!,Positive
+Worth every penny incredible deal truly!,Positive
+Superb quality surpassed expectations completely!,Positive
+Delighted with my purchase absolutely thrilled!,Positive
+Amazing customer support and great product!,Positive
+Best investment I could have made today!,Positive
+Worst product ever received defective broken!,Negative
+Complete trash total money waster here!,Negative
+Absolutely ridiculous poor terrible awful!,Negative
+Disgraceful poor quality unacceptable service!,Negative
+Horrible mistake regret buying immediately!,Negative
+This is completely useless broken garbage!,Negative
+Worst purchase decision in my entire life!,Negative
+Extremely bad poor quality bad service!,Negative
+Total failure complete disappointment here!,Negative
+Avoid this product at all costs!,Negative
+It works fine nothing remarkable at all.,Neutral
+Standard quality meets basic requirements.,Neutral
+Acceptable product does its job okay.,Neutral
+Basic features nothing too fancy here.,Neutral
+Moderate quality fair for the price.,Neutral
+Fairly simple straightforward product so.,Neutral
+Gets the job done adequately enough.,Neutral
+Conventional product standard nothing special.,Neutral
+Functional and reliable nothing fancy though.,Neutral
+Normal product performs expected functions.,Neutral
+Simply wonderful absolutely perfect product!,Positive
+This has changed my life completely forever!,Positive
+Exceptional product exceeded my expectations!,Positive
+Remarkable quality outstanding wonderful service!,Positive
+Unbelievable value for money truly fantastic!,Positive
+Marvelous product absolutely love it great!,Positive
+Sensational fantastic service amazing product!,Positive
+Stunning design excellent functionality here!,Positive
+Beautiful quality impressive highly recommended!,Positive
+Wonderful experience perfect satisfaction truly!,Positive
+Extremely poor quality unacceptable broken!,Negative
+This is the worst thing I purchased!,Negative
+Absolutely pathetic customer service poor!,Negative
+Terrible defective product avoid entirely!,Negative
+Useless broken didn't work as advertised!,Negative
+Started breaking immediately poor quality!,Negative
+Complete failure right out of the box!,Negative
+Worst quality ever seen so disappointing!,Negative
+Should have read the bad reviews first!,Negative
+Disappointing product terrible experience today!,Negative
+Adequate product serves the purpose needed.,Neutral
+Works as expected nothing more nothing less.,Neutral
+Simple basic product fairly straightforward.,Neutral
+Meets expectations reasonably good value.,Neutral
+Decent product fairly satisfied overall.,Neutral
+Pretty basic straightforward conventional item.,Neutral
+Functional and practical nothing fancy really.,Neutral
+Average quality decent for the money.,Neutral
+Routine product performs as expected here.,Neutral
+OK product nothing to complain about honestly.,Neutral
+Absolutely stunning fantastic product here!,Positive
+I'm so happy with this purchase truly!,Positive
+Excellent quality great service very happy!,Positive
+Love everything about this product perfect!,Positive
+Outstanding design impressive functionality!,Positive
+Highly satisfied with my purchase today!,Positive
+Amazing product great value for money!,Positive
+Wonderful quality exceeded all expectations!,Positive
+Perfect solution for my needs truly!,Positive
+Best quality excellent customer support!,Positive
+Terrible product worst purchase ever made!,Negative
+Horrible quality broke immediately completely!,Negative
+Waste of money poor quality defective!,Negative
+Absolutely awful disappointing poor service!,Negative
+Terrible experience don't buy this product!,Negative
+Bad quality not worth the price!,Negative
+Completely disappointed with this product!,Negative
+Useless garbage should have returned it!,Negative
+Worst experience very disappointed today!,Negative
+Poor workmanship bad customer service!,Negative
+Good product overall decent quality fine.,Neutral
+Average quality fairly satisfied with it.,Neutral
+Meets expectations basic product decent.,Neutral
+Fair product works as described okay.,Neutral
+Simple product functional nothing special.,Neutral
+Acceptable quality decent for the price.,Neutral
+Decent product fairly good so far.,Neutral
+Works fine nothing remarkable really here.,Neutral
+Standard quality average product nothing wow.,Neutral
+Basic product meets basic needs well.,Neutral
+Incredible amazing fantastic outstanding product!,Positive
+This product is perfect absolutely amazing!,Positive
+Five star rating absolutely love this!,Positive
+Exceptional quality highly recommended purchase!,Positive
+Brilliant product changed my life truly!,Positive
+Wonderful quality fantastic service excellent!,Positive
+Phenomenal product worth every penny!,Positive
+Magnificent quality outstanding product here!,Positive
+Superb product great purchase satisfied!,Positive
+Marvelous quality impressed very happy!,Positive
+Absolutely disgusting poor terrible garbage!,Negative
+Worst product ever received completely broken!,Negative
+Total disaster poor quality bad service!,Negative
+Horrible experience regret buying completely!,Negative
+Awful quality unacceptable broken defective!,Negative
+Pathetic poor workmanship bad experience!,Negative
+Disgraceful quality poor customer service!,Negative
+Terrible disappointing awful poor quality!,Negative
+Worse than expected disappointing purchase!,Negative
+Extremely poor quality unacceptable product!,Negative
+Satisfactory product decent quality adequate.,Neutral
+Medium quality fair product so far.,Neutral
+Moderate product works fine nothing extra.,Neutral
+Regular product fairly straightforward basic.,Neutral
+Standard quality average product okay.,Neutral
+Acceptable product does the job fine.,Neutral
+Decent enough fairly satisfied really.,Neutral
+Normal quality product meets expectations.,Neutral
+Average product fairly good so far.,Neutral
+Reasonable quality decent product overall.,Neutral
+Absolutely wonderful exceptional product truly!,Positive
+This is perfect exactly what I wanted!,Positive
+Fantastic quality outstanding excellent service!,Positive
+Amazing product love it so much!,Positive
+Brilliant service fantastic quality here!,Positive
+Perfect purchase best decision ever made!,Positive
+Outstanding product exceeded expectations greatly!,Positive
+Wonderful experience very satisfied truly!,Positive
+Excellent quality great product great service!,Positive
+Fantastic purchase highly recommend product!,Positive
+Totally horrible worst product ever!,Negative
+Completely worthless broken poor quality!,Negative
+Absolutely terrible garbage waste of money!,Negative
+Horrific experience avoid this product!,Negative
+Disgusting quality poor customer service!,Negative
+Terrible disappointed completely regret it!,Negative
+Awful poor quality unacceptable completely!,Negative
+Worst quality ever experienced so bad!,Negative
+Extremely disappointing bad product here!,Negative
+Poor quality bad experience not recommended!,Negative
+Fairly good product satisfied decent.,Neutral
+Good enough average product works well.,Neutral
+Nice product fairly decent quality.,Neutral
+Reasonable product acceptable quality fine.,Neutral
+Decent quality product fairly satisfied.,Neutral
+Adequate product meets needs fairly.,Neutral
+Passable product works as expected.,Neutral
+Average quality satisfactory product overall.,Neutral
+Fair product quality fairly decent.,Neutral
+Okay product satisfactory nothing fancy.,Neutral
